@@ -1,0 +1,39 @@
+# OS-specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Xcode
+build/
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata
+!*.xcworkspace/contents.xcworkspacedata
+ios/Pods/
+ios/build/
+.xcode.env.local
+
+# Android
+.gradle/
+local.properties
+/android/app/build/
+/android/build/
+/android/app/src/main/assets/index.android.bundle
+*.apk
+*.aar
+*.keystore
+!debug.keystore
+
+# Ruby / Bundler
+.bundle/
+vendor/bundle/
+vendor/ruby/
